@@ -39,5 +39,3 @@ hi we're still learning how to use this so it'll be a wip and very bare bones an
         </td>
     </tr>
 </table>
-
-<img src="[https://files.catbox.moe/vboly7.png" width=700 />
