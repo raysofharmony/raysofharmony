@@ -1,3 +1,5 @@
+<img src="https://files.catbox.moe/j8yy0g.png" width=700 />
+
 hi we're still learning how to use this so it'll be a wip and very bare bones and long for now, we'll make it pretty and shorter in the future ^_^ our strwpg is way prettier lolol
 
 <img src="https://komarev.com/ghpvc/?username=raysofharmony&color=7294C2&style=flat&label=sillies&abbreviated=true"/>
@@ -37,3 +39,5 @@ hi we're still learning how to use this so it'll be a wip and very bare bones an
         </td>
     </tr>
 </table>
+
+<img src="[https://files.catbox.moe/vboly7.png" width=700 />
