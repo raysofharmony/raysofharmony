@@ -6,8 +6,6 @@ hi we're still learning how to use this so it'll be a wip and very bare bones an
 
 we dont follow back sorry...
 
-
-
 <table>
     <tr>
         <td>
@@ -43,5 +41,7 @@ we dont follow back sorry...
         </td>
     </tr>
 </table>
+
+<img src="https://komarev.com/ghpvc/?username=raysofharmony&color=7294C2&style=flat&label=sillies&abbreviated=true"/>
 
 </dix>
