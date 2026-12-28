@@ -1,6 +1,6 @@
 <div align="center" align="top">
 
-<img src="https://files.catbox.moe/28xbgd.png" width="210" align="left" />
+<img src="https://files.catbox.moe/vboly7.png" width="700"/>
 
 hi we're still learning how to use this so it'll be a wip and very bare bones and long for now, we'll make it pretty and shorter in the future ^_^ our strwpg is way prettier lolol
 
