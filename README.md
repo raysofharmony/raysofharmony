@@ -1,6 +1,6 @@
-<div align="center">
+<div align="center" align="top">
 
-<img src="https://files.catbox.moe/j8yy0g.png" width=700 />
+<img src="https://files.catbox.moe/28xbgd.png" width="210" align="left" />
 
 hi we're still learning how to use this so it'll be a wip and very bare bones and long for now, we'll make it pretty and shorter in the future ^_^ our strwpg is way prettier lolol
 
@@ -44,4 +44,4 @@ we dont follow back sorry...
 
 <img src="https://komarev.com/ghpvc/?username=raysofharmony&color=7294C2&style=flat&label=sillies&abbreviated=true"/>
 
-</dix>
+</div>
