@@ -4,7 +4,7 @@
 
 hi we're still learning how to use this so it'll be a wip and very bare bones and long for now, we'll make it pretty and shorter in the future ^_^ our strwpg is way prettier lolol
 
-we dont follow back sorry...
+we dont follow back unless we know who you are sorry...
 
 <table>
     <tr>
@@ -36,7 +36,7 @@ we dont follow back sorry...
 <table>
     <tr>
         <td>
-            <details><summary><b>iwc / thin ice</b></summary>$${\color{#7294C2}\textsf{⋆ }}$$ christians<br>$${\color{#7294C2}\textsf{⋆ }}$$ bodily cishet men<br>$${\color{#7294C2}\textsf{⋆ }}$$ under 18 or over 29 bodily unless we're already friends<br>$${\color{#7294C2}\textsf{⋆ }}$$ endo systems, you make us kinda uncomfortable but we've stopped caring as much? idk<br>$${\color{#7294C2}\textsf{⋆ }}$$ heavily use fonts (font generators or wtv)... we find them hard to read<br>$${\color{#7294C2}\textsf{⋆ }}$$ fans of south park, hazbin hotel/helluva boss, homestuck, hetalia, danganronpa, and similar<br>$${\color{#7294C2}\textsf{(we\ probably\ don't\ wanna\ be\ friends\ w\ you...)}}$$
+            <details><summary><b>iwc / thin ice</b></summary>$${\color{#7294C2}\textsf{⋆ }}$$ christians<br>$${\color{#7294C2}\textsf{⋆ }}$$ bodily cishet men<br>$${\color{#7294C2}\textsf{⋆ }}$$ under 18 or over 29 bodily unless we already know you<br>$${\color{#7294C2}\textsf{⋆ }}$$ endo systems, you make us kinda uncomfortable but we've stopped caring as much? idk<br>$${\color{#7294C2}\textsf{⋆ }}$$ heavily use fonts (font generators or wtv)... we find them hard to read<br>$${\color{#7294C2}\textsf{⋆ }}$$ fans of south park, hazbin hotel/helluva boss, homestuck, hetalia, danganronpa, and similar<br>$${\color{#7294C2}\textsf{(we\ probably\ don't\ wanna\ be\ friends\ w\ you...)}}$$
             </details>
         </td>
     </tr>
