@@ -27,7 +27,7 @@ we dont follow back sorry...
 <table>
     <tr>
         <td>
-            <details><summary><b>dni</b></summary>$${\color{#7294C2}\textsf{⋆ }}$$ <a href=https://dni-criterialist.carrd.co>basic dni criteria</a> / t.r.a.s.h.<br>$${\color{#7294C2}\textsf{⋆ }}$$ anti-therians / alterhumans<br>$${\color{#7294C2}\textsf{⋆ }}$$ shblr / shtwt / edblr / edtwt / thinspo / pro-ana<br>$${\color{#7294C2}\textsf{⋆ }}$$ ai "artists" / pro gen-ai, including c.ai<br>$${\color{#7294C2}\textsf{⋆ }}$$ support / participate in cringe culture<br>$${\color{#7294C2}\textsf{⋆ }}$$ our exes and ex-friends<br>$${\color{#7294C2}\textsf{⋆ }}$$ under 15 bodily unless necessary<br>$${\color{#7294C2}\textsf{⋆ }}$$ skin / uniform stealers including skins off pinterest<br>$${\color{#7294C2}\textsf{⋆ }}$$ radqueers and pro / darkshippers, you make us uncomfortable<br>$${\color{#7294C2}\textsf{(we'll\ probably\ block\ you...)}}$$
+            <details><summary><b>dni</b></summary>$${\color{#7294C2}\textsf{⋆ }}$$ <a href=https://dni-criterialist.carrd.co>basic dni criteria</a> / t.r.a.s.h.<br>$${\color{#7294C2}\textsf{⋆ }}$$ anti-therians / alterhumans<br>$${\color{#7294C2}\textsf{⋆ }}$$ shblr / shtwt / edblr / edtwt / thinspo / pro-ana<br>$${\color{#7294C2}\textsf{⋆ }}$$ ai "artists" / pro gen-ai, including c.ai<br>$${\color{#7294C2}\textsf{⋆ }}$$ support / participate in cringe culture<br>$${\color{#7294C2}\textsf{⋆ }}$$ our exes and ex-friends<br>$${\color{#7294C2}\textsf{⋆ }}$$ under 15 bodily unless necessary<br>$${\color{#7294C2}\textsf{⋆ }}$$ skin / uniform stealers including skins off pinterest<br>$${\color{#7294C2}\textsf{⋆ }}$$ radqueers and pro / darkshippers, you make us uncomfortable<br>$${\color{#7294C2}\textsf{⋆ }}$$ fans of harry potter, family guy, the coffin of andy and leyley, boyfriend to death, killing stalking, yandere simulator, and similar<br>$${\color{#7294C2}\textsf{(we'll\ probably\ block\ you...)}}$$
             </details>
         </td>
     </tr>
@@ -36,7 +36,7 @@ we dont follow back sorry...
 <table>
     <tr>
         <td>
-            <details><summary><b>iwc / thin ice</b></summary>$${\color{#7294C2}\textsf{⋆ }}$$ christians<br>$${\color{#7294C2}\textsf{⋆ }}$$ bodily cishet men<br>$${\color{#7294C2}\textsf{⋆ }}$$ under 18 or over 29 bodily unless we're already friends<br>$${\color{#7294C2}\textsf{⋆ }}$$ endo systems, you make us kinda uncomfortable but we've stopped caring as much? idk<br>$${\color{#7294C2}\textsf{⋆ }}$$ heavily use fonts (font generators or wtv)... we find them hard to read<br>$${\color{#7294C2}\textsf{(we\ probably\ don't\ wanna\ be\ friends\ w\ you...)}}$$
+            <details><summary><b>iwc / thin ice</b></summary>$${\color{#7294C2}\textsf{⋆ }}$$ christians<br>$${\color{#7294C2}\textsf{⋆ }}$$ bodily cishet men<br>$${\color{#7294C2}\textsf{⋆ }}$$ under 18 or over 29 bodily unless we're already friends<br>$${\color{#7294C2}\textsf{⋆ }}$$ endo systems, you make us kinda uncomfortable but we've stopped caring as much? idk<br>$${\color{#7294C2}\textsf{⋆ }}$$ heavily use fonts (font generators or wtv)... we find them hard to read<br>$${\color{#7294C2}\textsf{⋆ }}$$ fans of south park, hazbin hotel/helluva boss, homestuck, hetalia, danganronpa, and similar<br>$${\color{#7294C2}\textsf{(we\ probably\ don't\ wanna\ be\ friends\ w\ you...)}}$$
             </details>
         </td>
     </tr>
