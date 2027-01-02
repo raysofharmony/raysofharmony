@@ -36,7 +36,7 @@ we dont follow back sorry...
 <table>
     <tr>
         <td>
-            <details><summary><b>iwc / thin ice</b></summary>$${\color{#7294C2}\textsf{⋆ }}$$ christians<br>$${\color{#7294C2}\textsf{⋆ }}$$ bodily cishet men<br>$${\color{#7294C2}\textsf{⋆ }}$$ under 18 or over 29 bodily unless we're already friends<br>$${\color{#7294C2}\textsf{⋆ }}$$ endo systems, you make us kinda uncomfortable but we've stopped caring as much? idk<br>$${\color{#7294C2}\textsf{(we\ probably\ don't\ wanna\ be\ friends\ w\ you...)}}$$
+            <details><summary><b>iwc / thin ice</b></summary>$${\color{#7294C2}\textsf{⋆ }}$$ christians<br>$${\color{#7294C2}\textsf{⋆ }}$$ bodily cishet men<br>$${\color{#7294C2}\textsf{⋆ }}$$ under 18 or over 29 bodily unless we're already friends<br>$${\color{#7294C2}\textsf{⋆ }}$$ endo systems, you make us kinda uncomfortable but we've stopped caring as much? idk<br>$${\color{#7294C2}\textsf{⋆ }}$$ heavily use fonts (font generators or wtv)... we find them hard to read<br>$${\color{#7294C2}\textsf{(we\ probably\ don't\ wanna\ be\ friends\ w\ you...)}}$$
             </details>
         </td>
     </tr>
